@@ -1,5 +1,5 @@
 # Simulador de Supermercado con Concurrencia en Java
-#SUPERMERCADO SURTIPOBRE DONDE LA PLATA SI ALCANZA!
+## SUPERMERCADO SURTIPOBRE DONDE LA PLATA SI ALCANZA!
 
 ## Descripción
 
